@@ -1,0 +1,8 @@
+{"backend_state":"ready","kernel":"python3","kernel_state":"idle","kernel_usage":{"cpu":0,"memory":0},"last_backend_state":1763737419310,"last_ipynb_save":1763745019179,"metadata":{"language_info":{"codemirror_mode":{"name":"ipython","version":3},"file_extension":".py","name":"python","nbconvert_exporter":"python","pygments_lexer":"ipython3","version":"3.9.7"}},"type":"settings"}
+{"cell_type":"code","id":"0b370b","input":"# Create histogram of purchase amounts\nplt.figure(figsize=(10, 6))\nplt.hist(customers['Amount'], bins=10, alpha=0.7, edgecolor='black')\nplt.title('Distribution of Purchase Amounts')\nplt.xlabel('Amount ($)')\nplt.ylabel('Frequency')\nplt.grid(True, alpha=0.3)\nplt.show()","pos":3,"type":"cell"}
+{"cell_type":"code","id":"99be9d","input":"import pandas as pd\nimport matplotlib.pyplot as plt\nimport seaborn as sns\n\n# Load customer data\ncustomers = pd.read_csv('../raw_data/customer_data_raw.csv')\nprint(f\"Loaded {len(customers)} customer records\")\ncustomers.head()","pos":1,"type":"cell"}
+{"cell_type":"code","id":"ca8dc5","input":"# Revenue analysis\ntotal_revenue = customers['Amount'].sum()\navg_purchase = customers['Amount'].mean()\n\nprint(f\"Total Revenue: ${total_revenue:.2f}\")\nprint(f\"Average Purchase: ${avg_purchase:.2f}\")","pos":2,"type":"cell"}
+{"cell_type":"markdown","id":"3bfd48","input":"## TODO\n- [ ] Add customer segmentation analysis\n- [ ] Create dashboard\n- [ ] Export results to CSV","pos":4,"type":"cell"}
+{"cell_type":"markdown","id":"e5ffb7","input":"# Customer Data Analysis - Version 2\n\nUpdated analysis with better visualizations.\nPrevious version had some bugs in the calculations.","pos":0,"type":"cell"}
+{"id":0,"time":1763744989648,"type":"user"}
+{"last_load":1763737419314,"type":"file"}
